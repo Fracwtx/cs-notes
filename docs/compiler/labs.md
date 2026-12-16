@@ -45,3 +45,7 @@ python3 实验/check.py
 ## 5　第 6 章实验
 
 [查看实验、运行方法和源码](./labs/ir.md)　·　[返回第 6 章](./04-intermediate-representations.md)
+
+## 6　第 7 章实验
+
+[查看实验、运行方法和源码](./labs/translation.md)　·　[返回第 7 章](./05-syntax-driven-translation.md)
