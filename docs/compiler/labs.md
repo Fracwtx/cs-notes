@@ -57,3 +57,7 @@ python3 实验/check.py
 ## 8　第 9 章实验
 
 [查看实验、运行方法和源码](./labs/shape.md)　·　[返回第 9 章](./07-code-shape.md)
+
+## 9　第 10 章实验
+
+[查看实验、运行方法和源码](./labs/local.md)　·　[返回第 10 章](./08-local-optimization.md)
