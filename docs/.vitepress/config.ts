@@ -9,6 +9,7 @@ const compiler = [
     { text: '03　从正则式生成扫描器', link: '/compiler/02-scanner-construction' },
     { text: '04　向前看一个词能决定什么', link: '/compiler/03-syntax-analysis' },
     { text: '05　为什么要等到右端才决定', link: '/compiler/03-lr-parsing' },
+    { text: '06　怎样表示尚未执行的程序', link: '/compiler/04-intermediate-representations' },
     { text: '附录 A　读写 ILOC', link: '/compiler/appendix-iloc' }
   ] },
   { text: '练习与实验', items: [

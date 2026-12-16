@@ -1,6 +1,6 @@
 # CS Notes · 计算机科学笔记
 
-[课程目录](https://fracwtx.github.io/cs-notes/) · [编译器工程](https://fracwtx.github.io/cs-notes/compiler/) · [离线版](docs/public/compiler/volume-1.zip)
+[课程目录](https://fracwtx.github.io/cs-notes/) · [编译器工程](https://fracwtx.github.io/cs-notes/compiler/) · [第一卷离线版](docs/public/compiler/volume-1.zip)
 
 ## 1　从哪里读起
 
@@ -15,9 +15,10 @@
 | 03 | 第 2 章 | [从正则式生成扫描器](docs/compiler/02-scanner-construction.md) |
 | 04 | 第 3 章 | [向前看一个词能决定什么](docs/compiler/03-syntax-analysis.md) |
 | 05 | 第 3 章 | [为什么要等到右端才决定](docs/compiler/03-lr-parsing.md) |
+| 06 | 第 4 章 | [怎样表示尚未执行的程序](docs/compiler/04-intermediate-representations.md) |
 | 附录 A | 附录 A | [读写 ILOC](docs/compiler/appendix-iloc.md) |
 
-文件名前缀取自原书章号。教程第 6–19 章和附录 B 目前只有规划，进度见[覆盖清单](docs/compiler/coverage.md)和[核对记录](docs/compiler/audit.md)。软件分析、形式语言与自动机、机器学习、数值分析、密码学、Rust、LLVM 暂为专题入口。
+后续章节及实验按章发布，第一卷压缩包保留原貌。文件名前缀取自原书章号。教程第 7–19 章和附录 B 目前只有规划，进度见[覆盖清单](docs/compiler/coverage.md)和[核对记录](docs/compiler/audit.md)。软件分析、形式语言与自动机、机器学习、数值分析、密码学、Rust、LLVM 暂为专题入口。
 
 ## 2　开发和验证
 
