@@ -13,7 +13,7 @@ search: false
     <div class="intro">
       <p class="eyebrow">自学教程 &nbsp; / &nbsp; 从源代码到机器代码</p>
       <h2>编译器工程</h2>
-      <p>给定一行赋值语句，编译器怎样认出每个单词，又怎样确定运算顺序？从一条表达式出发，写出能报告错误位置的语法分析器，再把语法树变成可分析的中间表示。</p>
+      <p>给定一行赋值语句，编译器怎样认出每个单词，又怎样确定运算顺序？从一条表达式出发，写出语法分析器，推导类型与存储布局，再跟踪一次递归调用如何保存和恢复现场。</p>
       <div class="actions">
         <a class="start" href="./compiler/01-introduction.html">从第 1 章读起 <span aria-hidden="true">→</span></a>
         <a href="./compiler/">全书地图</a>
@@ -34,6 +34,7 @@ search: false
         <a href="./compiler/03-lr-parsing.html"><span>05</span>为什么要等到右端才决定</a>
         <a href="./compiler/04-intermediate-representations.html"><span>06</span>怎样表示尚未执行的程序</a>
         <a href="./compiler/05-syntax-driven-translation.html"><span>07</span>如何让语法带上含义</a>
+        <a href="./compiler/06-implementing-procedures.html"><span>08</span>一次调用需要保存什么</a>
         <a href="./compiler/appendix-iloc.html"><span>A</span>读写 ILOC</a>
       </div>
     </section>
@@ -41,7 +42,7 @@ search: false
       <h2>配套资料</h2>
       <div class="chapters">
         <a href="./compiler/labs.html">贯通实验 <small>Python 3</small></a>
-        <a href="./compiler/answers.html">自测参考答案 <small>60 题</small></a>
+        <a href="./compiler/answers.html">自测参考答案 <small>74 题</small></a>
         <a href="./compiler/coverage.html">知识覆盖清单</a>
         <a href="./compiler/textbook.html">原书逐节目录</a>
         <a href="./compiler/figures.html">图表定位</a>

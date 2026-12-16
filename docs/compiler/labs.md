@@ -49,3 +49,7 @@ python3 实验/check.py
 ## 6　第 7 章实验
 
 [查看实验、运行方法和源码](./labs/translation.md)　·　[返回第 7 章](./05-syntax-driven-translation.md)
+
+## 7　第 8 章实验
+
+[查看实验、运行方法和源码](./labs/procedures.md)　·　[返回第 8 章](./06-implementing-procedures.md)
