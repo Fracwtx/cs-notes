@@ -1,0 +1,62 @@
+---
+layout: page
+title: 计算机科学笔记
+search: false
+---
+
+<main class="shelf">
+  <header class="shelf-title">
+    <h1>计算机科学笔记</h1>
+    <span>FRACWTX &nbsp; / &nbsp; CS NOTES</span>
+  </header>
+  <section class="featured">
+    <div class="intro">
+      <p class="eyebrow">第一卷 &nbsp; / &nbsp; 编译器前端</p>
+      <h2>编译器工程</h2>
+      <p>给定一行赋值语句，编译器怎样认出每个单词，又怎样确定运算顺序？从一条表达式出发，逐步写出一个能报告错误位置的语法分析器。</p>
+      <div class="actions">
+        <a class="start" href="./compiler/01-introduction.html">从第 1 章读起 <span aria-hidden="true">→</span></a>
+        <a href="./compiler/">全书地图</a>
+      </div>
+    </div>
+    <figure class="tree-example">
+      <img src="/images/expression.svg" width="444" height="280" alt="赋值 a = (a + 2) * b 的语法树。根是赋值，左侧是 a，右侧是乘法，乘法左子树为 a 加 2，右子树为 b。"/>
+    </figure>
+  </section>
+  <div class="collection">
+    <section>
+      <h2>本卷目录</h2>
+      <div class="chapters">
+        <a href="./compiler/01-introduction.html"><span>01</span>翻译一句程序要做哪些决定</a>
+        <a href="./compiler/02-lexical-analysis.html"><span>02</span>怎样用有限记忆识别单词</a>
+        <a href="./compiler/02-scanner-construction.html"><span>03</span>从正则式生成扫描器</a>
+        <a href="./compiler/03-syntax-analysis.html"><span>04</span>向前看一个词能决定什么</a>
+        <a href="./compiler/03-lr-parsing.html"><span>05</span>为什么要等到右端才决定</a>
+        <a href="./compiler/appendix-iloc.html"><span>A</span>读写 ILOC</a>
+      </div>
+    </section>
+    <section>
+      <h2>配套资料</h2>
+      <div class="chapters">
+        <a href="./compiler/labs.html">贯通实验 <small>Python 3</small></a>
+        <a href="./compiler/answers.html">自测参考答案 <small>36 题</small></a>
+        <a href="./compiler/coverage.html">知识覆盖清单</a>
+        <a href="./compiler/textbook.html">原书逐节目录</a>
+        <a href="./compiler/figures.html">图表定位</a>
+        <a href="./compiler/volume-1.zip" download>下载离线包 <small>Markdown + Python</small></a>
+      </div>
+    </section>
+  </div>
+  <section class="subjects">
+    <h2>其他专题 <small>尚未发布</small></h2>
+    <nav aria-label="其他专题">
+      <a href="./software-analysis/">软件分析</a>
+      <a href="./automata/">形式语言与自动机</a>
+      <a href="./machine-learning/">机器学习</a>
+      <a href="./numerical-analysis/">数值分析</a>
+      <a href="./cryptography/">密码学</a>
+      <a href="./rust/">Rust</a>
+      <a href="./llvm/">LLVM</a>
+    </nav>
+  </section>
+</main>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="444" height="280" viewBox="0 0 444 280">
+ <defs>
+  <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
+    <circle cx="8" cy="8" r=".8" fill="#e3fff3" opacity=".19"/>
+  </pattern>
+ </defs>
+ <rect width="444" height="280" fill="#123e39"/>
+ <rect width="444" height="280" fill="url(#grid)"/>
+ <g font-family="ui-monospace, 'SFMono-Regular', Consolas, monospace" text-anchor="middle">
+  <text x="222" y="35" fill="#e7f6eb" font-size="18">a = (a + 2) * b;</text>
+  <path d="M190 77L101 133M190 77L279 133M279 133L208 189M279 133L350 189M208 189L154 245M208 189L262 245" stroke="#bbdcca" stroke-width="1.6" fill="none"/>
+  <g fill="#cce8ae">
+    <circle cx="190" cy="77" r="18"/><circle cx="279" cy="133" r="18"/><circle cx="208" cy="189" r="18"/>
+  </g>
+  <g fill="#163e34" font-size="21">
+    <text x="190" y="84">=</text><text x="279" y="143">*</text><text x="208" y="196">+</text>
+  </g>
+  <g fill="#123e39" stroke="#cee4d7" stroke-width="1.4">
+    <circle cx="101" cy="133" r="17"/><circle cx="350" cy="189" r="17"/><circle cx="154" cy="245" r="17"/><circle cx="262" cy="245" r="17"/>
+  </g>
+  <g fill="#eff7ef" font-size="18">
+    <text x="101" y="139">a</text><text x="350" y="195">b</text><text x="154" y="251">a</text><text x="262" y="251">2</text>
+  </g>
+ </g>
+</svg>

@@ -1,0 +1,49 @@
+# CS Notes · 计算机科学笔记
+
+[课程目录](https://fracwtx.github.io/cs-notes/) · [编译器工程](https://fracwtx.github.io/cs-notes/compiler/) · [离线版](docs/public/compiler/volume-1.zip)
+
+## 1　从哪里读起
+
+用 `a = (a + 2) * b;` 做一次实验。空格可以去掉吗？括号能不能去掉？如果右括号丢了，分析器在哪里第一次有了足够的证据来报告错误？
+
+《编译器工程》第一卷沿着这些问题，讲解编译概览、词法分析、扫描器构造、预测分析与 LR 分析。另有 ILOC 附录、36 道自测和独立答案、6 个 Python 实验程序。以 Cooper 和 Torczon 的 *Engineering a Compiler* 第三版为知识范围。仓库不包含教材 PDF。
+
+| 教程 | 原书 | Markdown |
+| --- | --- | --- |
+| 01 | 第 1 章 | [翻译一句程序要做哪些决定](docs/compiler/01-introduction.md) |
+| 02 | 第 2 章 | [怎样用有限记忆识别单词](docs/compiler/02-lexical-analysis.md) |
+| 03 | 第 2 章 | [从正则式生成扫描器](docs/compiler/02-scanner-construction.md) |
+| 04 | 第 3 章 | [向前看一个词能决定什么](docs/compiler/03-syntax-analysis.md) |
+| 05 | 第 3 章 | [为什么要等到右端才决定](docs/compiler/03-lr-parsing.md) |
+| 附录 A | 附录 A | [读写 ILOC](docs/compiler/appendix-iloc.md) |
+
+文件名前缀取自原书章号。教程第 6–19 章和附录 B 目前只有规划，进度见[覆盖清单](docs/compiler/coverage.md)和[核对记录](docs/compiler/audit.md)。软件分析、形式语言与自动机、机器学习、数值分析、密码学、Rust、LLVM 暂为专题入口。
+
+## 2　开发和验证
+
+使用 Node.js 24、npm 和 Python 3。在仓库根目录执行以下命令。
+
+```bash
+npm ci
+npm run docs:dev
+```
+
+开发地址见终端，路径带 `/cs-notes/`。编辑 `docs/` 下的 Markdown 可实时预览。新增章节时同步更新 `docs/index.md`、专题首页和 `docs/.vitepress/config.ts` 中的侧栏。数学公式由 KaTeX 在构建时排版，Mermaid 图在阅读时按需加载。
+
+```bash
+python3 -B docs/compiler/labs/frontend.py 'a=(a+2)*b;' --trace
+python3 -B docs/compiler/labs/check.py
+npm run docs:build
+python3 scripts/check_site.py
+npm run docs:preview
+```
+
+`check.py` 会读取第 4、5 章中的两张表。站点检查会验证构建后的链接、锚点、资源路径和压缩包。`docs/compiler/labs/` 的源码直接嵌入相应实验页。
+
+使用 Typora 或 Obsidian 可下载 [第一卷 ZIP](docs/public/compiler/volume-1.zip)，解压后按包内《实验指南》运行。这个归档保留独立的中文目录及相对链接，更新线上内容时应单独核对离线版。
+
+## 3　发布
+
+[GitHub Pages 设置](https://github.com/Fracwtx/cs-notes/settings/pages)中的发布源选用 GitHub Actions。推送到 `main` 或手动运行 [Publish CS Notes](https://github.com/Fracwtx/cs-notes/actions/workflows/deploy.yml) 后，工作流会安装锁定的依赖、复算实验、构建站点并检查链接，全部通过后发布 `docs/.vitepress/dist/`。
+
+如需改仓库名，应同步修改 VitePress 的 `base`、站点图标路径、`scripts/check_site.py` 中的 `BASE` 和文档内的 GitHub 链接。部署配置参见 [VitePress 部署指南](https://vitepress.dev/guide/deploy)与 [GitHub Pages 工作流文档](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)。

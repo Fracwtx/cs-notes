@@ -1,0 +1,20 @@
+{
+  "name": "cs-notes",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs",
+    "dev": "npm run docs:dev",
+    "build": "npm run docs:build",
+    "preview": "npm run docs:preview"
+  },
+  "devDependencies": {
+    "@mdit/plugin-katex": "1.0.1",
+    "katex": "0.17.0",
+    "mermaid": "12.4.1",
+    "vitepress": "1.6.4",
+    "vue": "3.5.47"
+  }
+}
