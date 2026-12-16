@@ -37,6 +37,7 @@ search: false
         <a href="./compiler/06-implementing-procedures.html"><span>08</span>一次调用需要保存什么</a>
         <a href="./compiler/07-code-shape.html"><span>09</span>同一句源程序可以长成什么样</a>
         <a href="./compiler/08-local-optimization.html"><span>10</span>如何发现局部冗余</a>
+        <a href="./compiler/09-data-flow.html"><span>11</span>怎样对所有控制流路径推理</a>
         <a href="./compiler/appendix-iloc.html"><span>A</span>读写 ILOC</a>
       </div>
     </section>
@@ -44,7 +45,7 @@ search: false
       <h2>配套资料</h2>
       <div class="chapters">
         <a href="./compiler/labs.html">贯通实验 <small>Python 3</small></a>
-        <a href="./compiler/answers.html">自测参考答案 <small>104 题</small></a>
+        <a href="./compiler/answers.html">自测参考答案 <small>118 题</small></a>
         <a href="./compiler/coverage.html">知识覆盖清单</a>
         <a href="./compiler/textbook.html">原书逐节目录</a>
         <a href="./compiler/figures.html">图表定位</a>
