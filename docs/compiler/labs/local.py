@@ -43,7 +43,12 @@ class LVN:
         self.expr = {}
         self.const = {}
         self.literal = {}
-        self.new = count().__next__
+        self.next_id = 0
+
+    def new(self):
+        k = self.next_id
+        self.next_id += 1
+        return k
 
     def bind(self, x, k):
         if x in self.v:
@@ -273,6 +278,11 @@ def regions(code, edges):
 
 
 def paths_test():
+    base = LVN()
+    base.value("a")
+    arm = deepcopy(base)
+    assert arm.value("x") == base.value("y") == 1
+    assert "x" not in base.v and "y" not in arm.v
     edges = [(1, 3), (2,), (), (4, 6), (5,), (2,), (5,)]
     fragments = [block(s) for s in [
         "m = a + b; n = a + b", "p = c + d; r0 = c + d",
