@@ -53,3 +53,7 @@ python3 实验/check.py
 ## 7　第 8 章实验
 
 [查看实验、运行方法和源码](./labs/procedures.md)　·　[返回第 8 章](./06-implementing-procedures.md)
+
+## 8　第 9 章实验
+
+[查看实验、运行方法和源码](./labs/shape.md)　·　[返回第 9 章](./07-code-shape.md)

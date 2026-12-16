@@ -12,6 +12,7 @@ const compiler = [
     { text: '06　怎样表示尚未执行的程序', link: '/compiler/04-intermediate-representations' },
     { text: '07　如何让语法带上含义', link: '/compiler/05-syntax-driven-translation' },
     { text: '08　一次调用需要保存什么', link: '/compiler/06-implementing-procedures' },
+    { text: '09　同一句源程序可以长成什么样', link: '/compiler/07-code-shape' },
     { text: '附录 A　读写 ILOC', link: '/compiler/appendix-iloc' }
   ] },
   { text: '练习与实验', items: [

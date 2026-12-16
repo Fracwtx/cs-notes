@@ -36,6 +36,7 @@ jobs:
         run: |
           c++ -std=c++17 -Wall -Wextra -pedantic docs/compiler/labs/dispatch.cpp -o "$RUNNER_TEMP/dispatch"
           "$RUNNER_TEMP/dispatch"
+      - run: python3 -B docs/compiler/labs/shape.py
       - run: npm run docs:build
       - run: python3 scripts/check_site.py
       - uses: actions/upload-pages-artifact@v4

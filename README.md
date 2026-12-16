@@ -18,13 +18,14 @@
 | 06 | 第 4 章 | [怎样表示尚未执行的程序](docs/compiler/04-intermediate-representations.md) |
 | 07 | 第 5 章 | [如何让语法带上含义](docs/compiler/05-syntax-driven-translation.md) |
 | 08 | 第 6 章 | [一次调用需要保存什么](docs/compiler/06-implementing-procedures.md) |
+| 09 | 第 7 章 | [同一句源程序可以长成什么样](docs/compiler/07-code-shape.md) |
 | 附录 A | 附录 A | [读写 ILOC](docs/compiler/appendix-iloc.md) |
 
-后续章节及实验按章发布，第一卷压缩包保留原貌。文件名前缀取自原书章号。教程第 9–19 章和附录 B 目前只有规划，进度见[覆盖清单](docs/compiler/coverage.md)和[核对记录](docs/compiler/audit.md)。软件分析、形式语言与自动机、机器学习、数值分析、密码学、Rust、LLVM 暂为专题入口。
+后续章节及实验按章发布，第一卷压缩包保留原貌。文件名前缀取自原书章号。教程第 10–19 章和附录 B 目前只有规划，进度见[覆盖清单](docs/compiler/coverage.md)和[核对记录](docs/compiler/audit.md)。软件分析、形式语言与自动机、机器学习、数值分析、密码学、Rust、LLVM 暂为专题入口。
 
 ## 2　开发和验证
 
-使用 Node.js 24、npm 和 Python 3。第 8 章的派发对照实验另需支持 C++17 的编译器。在仓库根目录执行以下命令。
+使用 Node.js 24、npm 和 Python 3.9 或更高版本。第 8 章的派发对照实验另需支持 C++17 的编译器。在仓库根目录执行以下命令。
 
 ```bash
 npm ci
@@ -39,6 +40,7 @@ python3 -B docs/compiler/labs/check.py
 python3 -B docs/compiler/labs/ir.py
 python3 -B docs/compiler/labs/translation.py
 python3 -B docs/compiler/labs/procedures.py
+python3 -B docs/compiler/labs/shape.py
 c++ -std=c++17 -Wall -Wextra -pedantic docs/compiler/labs/dispatch.cpp -o /tmp/cs-notes-dispatch
 /tmp/cs-notes-dispatch
 npm run docs:build
