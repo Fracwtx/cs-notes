@@ -28,9 +28,10 @@
 | 16 | 第 11 章 | [怎样挑选目标指令](docs/compiler/11-instruction-selection.md) |
 | 17 | 第 12 章 | [什么时候发射下一条指令](docs/compiler/12-instruction-scheduling.md) |
 | 18 | 第 13 章 | [寄存器不够时怎么办](docs/compiler/13-register-allocation.md) |
+| 19 | 第 14 章 | [程序运行以后还要编译吗](docs/compiler/14-runtime-optimization.md) |
 | 附录 A | 附录 A | [读写 ILOC](docs/compiler/appendix-iloc.md) |
 
-后续章节及实验按章发布，第一卷压缩包保留原貌。文件名前缀取自原书章号。教程第 19 章和附录 B 目前只有规划，进度见[覆盖清单](docs/compiler/coverage.md)和[核对记录](docs/compiler/audit.md)。软件分析、形式语言与自动机、机器学习、数值分析、密码学、Rust、LLVM 暂为专题入口。
+后续章节及实验按章发布，第一卷压缩包保留原貌。文件名前缀取自原书章号。附录 B 目前只有规划，进度见[覆盖清单](docs/compiler/coverage.md)和[核对记录](docs/compiler/audit.md)。软件分析、形式语言与自动机、机器学习、数值分析、密码学、Rust、LLVM 暂为专题入口。
 
 ## 2　开发和验证
 
@@ -59,6 +60,7 @@ python3 -B docs/compiler/labs/advanced.py
 python3 -B docs/compiler/labs/selection.py
 python3 -B docs/compiler/labs/schedule.py
 python3 -B docs/compiler/labs/allocation.py
+python3 -B docs/compiler/labs/runtime.py
 c++ -std=c++17 -Wall -Wextra -pedantic docs/compiler/labs/dispatch.cpp -o /tmp/cs-notes-dispatch
 /tmp/cs-notes-dispatch
 npm run docs:build

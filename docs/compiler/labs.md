@@ -93,3 +93,7 @@ python3 实验/check.py
 ## 17　第 18 章实验
 
 [查看实验、运行方法和源码](./labs/allocation.md)　·　[返回第 18 章](./13-register-allocation.md)
+
+## 18　第 19 章实验
+
+[查看实验、运行方法和源码](./labs/runtime.md)　·　[返回第 19 章](./14-runtime-optimization.md)
