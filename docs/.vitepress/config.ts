@@ -15,6 +15,7 @@ const compiler = [
     { text: '09　同一句源程序可以长成什么样', link: '/compiler/07-code-shape' },
     { text: '10　如何发现局部冗余', link: '/compiler/08-local-optimization' },
     { text: '11　怎样对所有控制流路径推理', link: '/compiler/09-data-flow' },
+    { text: '12　让每个使用找到唯一定义', link: '/compiler/09-ssa' },
     { text: '附录 A　读写 ILOC', link: '/compiler/appendix-iloc' }
   ] },
   { text: '练习与实验', items: [
