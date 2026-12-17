@@ -69,3 +69,7 @@ python3 实验/check.py
 ## 11　第 12 章实验
 
 [查看实验、运行方法和源码](./labs/ssa.md)　·　[返回第 12 章](./09-ssa.md)
+
+## 12　第 13 章实验
+
+[查看实验、运行方法和源码](./labs/inter.md)　·　[返回第 13 章](./08-interprocedural.md)
