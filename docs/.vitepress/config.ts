@@ -21,6 +21,7 @@ const compiler = [
     { text: '15　为什么优化顺序会改变结果', link: '/compiler/10-advanced-optimization' },
     { text: '16　怎样挑选目标指令', link: '/compiler/11-instruction-selection' },
     { text: '17　什么时候发射下一条指令', link: '/compiler/12-instruction-scheduling' },
+    { text: '18　寄存器不够时怎么办', link: '/compiler/13-register-allocation' },
     { text: '附录 A　读写 ILOC', link: '/compiler/appendix-iloc' }
   ] },
   { text: '练习与实验', items: [

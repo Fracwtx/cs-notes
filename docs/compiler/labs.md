@@ -89,3 +89,7 @@ python3 实验/check.py
 ## 16　第 17 章实验
 
 [查看实验、运行方法和源码](./labs/schedule.md)　·　[返回第 17 章](./12-instruction-scheduling.md)
+
+## 17　第 18 章实验
+
+[查看实验、运行方法和源码](./labs/allocation.md)　·　[返回第 18 章](./13-register-allocation.md)

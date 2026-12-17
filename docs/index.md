@@ -44,6 +44,7 @@ search: false
         <a href="./compiler/10-advanced-optimization.html"><span>15</span>为什么优化顺序会改变结果</a>
         <a href="./compiler/11-instruction-selection.html"><span>16</span>怎样挑选目标指令</a>
         <a href="./compiler/12-instruction-scheduling.html"><span>17</span>什么时候发射下一条指令</a>
+        <a href="./compiler/13-register-allocation.html"><span>18</span>寄存器不够时怎么办</a>
         <a href="./compiler/appendix-iloc.html"><span>A</span>读写 ILOC</a>
       </div>
     </section>
@@ -51,7 +52,7 @@ search: false
       <h2>配套资料</h2>
       <div class="chapters">
         <a href="./compiler/labs.html">贯通实验 <small>Python 3</small></a>
-        <a href="./compiler/answers.html">自测参考答案 <small>206 题</small></a>
+        <a href="./compiler/answers.html">自测参考答案 <small>222 题</small></a>
         <a href="./compiler/coverage.html">知识覆盖清单</a>
         <a href="./compiler/textbook.html">原书逐节目录</a>
         <a href="./compiler/figures.html">图表定位</a>
