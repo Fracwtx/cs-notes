@@ -19,6 +19,7 @@ const compiler = [
     { text: '13　从一个过程走向整个程序', link: '/compiler/08-interprocedural' },
     { text: '14　怎样安全地删掉或移动计算', link: '/compiler/10-scalar-optimization' },
     { text: '15　为什么优化顺序会改变结果', link: '/compiler/10-advanced-optimization' },
+    { text: '16　怎样挑选目标指令', link: '/compiler/11-instruction-selection' },
     { text: '附录 A　读写 ILOC', link: '/compiler/appendix-iloc' }
   ] },
   { text: '练习与实验', items: [

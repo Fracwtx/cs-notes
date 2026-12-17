@@ -25,9 +25,10 @@
 | 13 | 8.6.2–8.7、9.4 | [从一个过程走向整个程序](docs/compiler/08-interprocedural.md) |
 | 14 | 10.1–10.6 | [怎样安全地删掉或移动计算](docs/compiler/10-scalar-optimization.md) |
 | 15 | 10.7–10.8 | [为什么优化顺序会改变结果](docs/compiler/10-advanced-optimization.md) |
+| 16 | 第 11 章 | [怎样挑选目标指令](docs/compiler/11-instruction-selection.md) |
 | 附录 A | 附录 A | [读写 ILOC](docs/compiler/appendix-iloc.md) |
 
-后续章节及实验按章发布，第一卷压缩包保留原貌。文件名前缀取自原书章号。教程第 16–19 章和附录 B 目前只有规划，进度见[覆盖清单](docs/compiler/coverage.md)和[核对记录](docs/compiler/audit.md)。软件分析、形式语言与自动机、机器学习、数值分析、密码学、Rust、LLVM 暂为专题入口。
+后续章节及实验按章发布，第一卷压缩包保留原貌。文件名前缀取自原书章号。教程第 17–19 章和附录 B 目前只有规划，进度见[覆盖清单](docs/compiler/coverage.md)和[核对记录](docs/compiler/audit.md)。软件分析、形式语言与自动机、机器学习、数值分析、密码学、Rust、LLVM 暂为专题入口。
 
 ## 2　开发和验证
 
@@ -53,6 +54,7 @@ python3 -B docs/compiler/labs/ssa.py
 python3 -B docs/compiler/labs/inter.py
 python3 -B docs/compiler/labs/scalar.py
 python3 -B docs/compiler/labs/advanced.py
+python3 -B docs/compiler/labs/selection.py
 c++ -std=c++17 -Wall -Wextra -pedantic docs/compiler/labs/dispatch.cpp -o /tmp/cs-notes-dispatch
 /tmp/cs-notes-dispatch
 npm run docs:build

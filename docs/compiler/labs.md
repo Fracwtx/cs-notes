@@ -81,3 +81,7 @@ python3 实验/check.py
 ## 14　第 15 章实验
 
 [查看实验、运行方法和源码](./labs/advanced.md)　·　[返回第 15 章](./10-advanced-optimization.md)
+
+## 15　第 16 章实验
+
+[查看实验、运行方法和源码](./labs/selection.md)　·　[返回第 16 章](./11-instruction-selection.md)
