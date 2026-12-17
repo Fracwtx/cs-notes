@@ -77,3 +77,7 @@ python3 实验/check.py
 ## 13　第 14 章实验
 
 [查看实验、运行方法和源码](./labs/scalar.md)　·　[返回第 14 章](./10-scalar-optimization.md)
+
+## 14　第 15 章实验
+
+[查看实验、运行方法和源码](./labs/advanced.md)　·　[返回第 15 章](./10-advanced-optimization.md)
