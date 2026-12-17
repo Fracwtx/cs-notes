@@ -23,7 +23,8 @@ const compiler = [
     { text: '17　什么时候发射下一条指令', link: '/compiler/12-instruction-scheduling' },
     { text: '18　寄存器不够时怎么办', link: '/compiler/13-register-allocation' },
     { text: '19　程序运行以后还要编译吗', link: '/compiler/14-runtime-optimization' },
-    { text: '附录 A　读写 ILOC', link: '/compiler/appendix-iloc' }
+    { text: '附录 A　读写 ILOC', link: '/compiler/appendix-iloc' },
+    { text: '附录 B　为分析选择数据结构', link: '/compiler/appendix-structures' }
   ] },
   { text: '练习与实验', items: [
     { text: '自测参考答案', link: '/compiler/answers' },

@@ -13,7 +13,7 @@ search: false
     <div class="intro">
       <p class="eyebrow">自学教程 &nbsp; / &nbsp; 从源代码到机器代码</p>
       <h2>编译器工程</h2>
-      <p>给定一行赋值语句，编译器怎样认出每个单词，又怎样确定运算顺序？从一条表达式出发，写出语法分析器，推导类型与存储布局，再跟踪一次递归调用如何保存和恢复现场。</p>
+      <p>给定一行赋值语句，编译器怎样认出每个单词，又怎样确定运算顺序？从一条表达式出发，写出语法分析器，推导类型与存储布局，跟踪一次递归调用如何保存现场，再为循环选择指令、安排寄存器，直到程序运行时决定哪些部分值得重新编译。</p>
       <div class="actions">
         <a class="start" href="./compiler/01-introduction.html">从第 1 章读起 <span aria-hidden="true">→</span></a>
         <a href="./compiler/">全书地图</a>
@@ -47,17 +47,18 @@ search: false
         <a href="./compiler/13-register-allocation.html"><span>18</span>寄存器不够时怎么办</a>
         <a href="./compiler/14-runtime-optimization.html"><span>19</span>程序运行以后还要编译吗</a>
         <a href="./compiler/appendix-iloc.html"><span>A</span>读写 ILOC</a>
+        <a href="./compiler/appendix-structures.html"><span>B</span>为分析选择数据结构</a>
       </div>
     </section>
     <section>
       <h2>配套资料</h2>
       <div class="chapters">
-        <a href="./compiler/labs.html">贯通实验 <small>Python 3</small></a>
-        <a href="./compiler/answers.html">自测参考答案 <small>238 题</small></a>
+        <a href="./compiler/labs.html">贯通实验 <small>Python · C++</small></a>
+        <a href="./compiler/answers.html">自测参考答案 <small>252 题</small></a>
         <a href="./compiler/coverage.html">知识覆盖清单</a>
         <a href="./compiler/textbook.html">原书逐节目录</a>
         <a href="./compiler/figures.html">图表定位</a>
-        <a href="./compiler/volume-1.zip" download>下载第一卷 <small>Markdown + Python</small></a>
+        <a href="./compiler/course.zip" download>下载全书 <small>Markdown + 源码</small></a>
       </div>
     </section>
   </div>

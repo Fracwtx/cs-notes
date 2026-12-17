@@ -47,6 +47,7 @@ jobs:
       - run: python3 -B docs/compiler/labs/schedule.py
       - run: python3 -B docs/compiler/labs/allocation.py
       - run: python3 -B docs/compiler/labs/runtime.py
+      - run: python3 -B docs/compiler/labs/structures.py
       - run: npm run docs:build
       - run: python3 scripts/check_site.py
       - uses: actions/upload-pages-artifact@v4

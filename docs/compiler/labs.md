@@ -4,7 +4,7 @@
 
 ## 1　先预测输出
 
-先[下载第一卷离线包](/compiler/volume-1.zip)，解压后进入 `编译器工程` 目录。实验只需要 Python 3 和标准库。以下命令采用 Bash 写法。建议保留原来的目录结构，`check.py` 会读正文中的两张表。不要使用 `python3 -O`，它会关闭断言。
+先[下载全书离线包](/compiler/course.zip)，解压后进入 `编译器工程` 目录。本节实验只需要 Python 3.9 或更新版本和标准库。第 8 章另有 C++17 派发实验。以下命令采用 Bash 写法。建议保留原来的目录结构，`check.py` 会读正文中的两张表。不要使用 `python3 -O`，它会关闭断言。
 
 ```bash
 python3 实验/frontend.py 'a = a * 2 * b * c * d;'
@@ -97,3 +97,7 @@ python3 实验/check.py
 ## 18　第 19 章实验
 
 [查看实验、运行方法和源码](./labs/runtime.md)　·　[返回第 19 章](./14-runtime-optimization.md)
+
+## 19　附录 B 实验
+
+[查看实验、运行方法和源码](./labs/structures.md)　·　[返回附录 B](./appendix-structures.md)

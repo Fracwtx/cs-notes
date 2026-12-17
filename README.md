@@ -1,12 +1,12 @@
 # CS Notes · 计算机科学笔记
 
-[课程目录](https://fracwtx.github.io/cs-notes/) · [编译器工程](https://fracwtx.github.io/cs-notes/compiler/) · [第一卷离线版](docs/public/compiler/volume-1.zip)
+[课程目录](https://fracwtx.github.io/cs-notes/) · [编译器工程](https://fracwtx.github.io/cs-notes/compiler/) · [全书离线版](https://fracwtx.github.io/cs-notes/compiler/course.zip)
 
 ## 1　从哪里读起
 
 用 `a = (a + 2) * b;` 做一次实验。空格可以去掉吗？括号能不能去掉？如果右括号丢了，分析器在哪里第一次有了足够的证据来报告错误？
 
-《编译器工程》第一卷沿着这些问题，讲解编译概览、词法分析、扫描器构造、预测分析与 LR 分析。另有 ILOC 附录、36 道自测和独立答案、6 个 Python 实验程序。以 Cooper 和 Torczon 的 *Engineering a Compiler* 第三版为知识范围。仓库不包含教材 PDF。
+《编译器工程》以这行程序为起点，依次推导扫描、分析、翻译、优化、代码生成与运行时决策。共 19 章、两篇附录和 252 道附独立答案的自测，配套 Python 实验及 C++ 派发对照程序。以 Cooper 和 Torczon 的 *Engineering a Compiler* 第三版为知识范围。仓库不包含教材 PDF。
 
 | 教程 | 原书 | Markdown |
 | --- | --- | --- |
@@ -30,8 +30,9 @@
 | 18 | 第 13 章 | [寄存器不够时怎么办](docs/compiler/13-register-allocation.md) |
 | 19 | 第 14 章 | [程序运行以后还要编译吗](docs/compiler/14-runtime-optimization.md) |
 | 附录 A | 附录 A | [读写 ILOC](docs/compiler/appendix-iloc.md) |
+| 附录 B | 附录 B | [为分析选择数据结构](docs/compiler/appendix-structures.md) |
 
-后续章节及实验按章发布，第一卷压缩包保留原貌。文件名前缀取自原书章号。附录 B 目前只有规划，进度见[覆盖清单](docs/compiler/coverage.md)和[核对记录](docs/compiler/audit.md)。软件分析、形式语言与自动机、机器学习、数值分析、密码学、Rust、LLVM 暂为专题入口。
+文件名前缀取自原书章号。逐节范围和验证边界见[覆盖清单](docs/compiler/coverage.md)及[核对记录](docs/compiler/audit.md)。软件分析、形式语言与自动机、机器学习、数值分析、密码学、Rust、LLVM 暂为专题入口。
 
 ## 2　开发和验证
 
@@ -61,6 +62,7 @@ python3 -B docs/compiler/labs/selection.py
 python3 -B docs/compiler/labs/schedule.py
 python3 -B docs/compiler/labs/allocation.py
 python3 -B docs/compiler/labs/runtime.py
+python3 -B docs/compiler/labs/structures.py
 c++ -std=c++17 -Wall -Wextra -pedantic docs/compiler/labs/dispatch.cpp -o /tmp/cs-notes-dispatch
 /tmp/cs-notes-dispatch
 npm run docs:build
@@ -70,7 +72,7 @@ npm run docs:preview
 
 `check.py` 会读取第 4、5 章中的两张表。站点检查会验证构建后的链接、锚点、资源路径和压缩包。`docs/compiler/labs/` 的源码直接嵌入相应实验页。
 
-使用 Typora 或 Obsidian 可下载 [第一卷 ZIP](docs/public/compiler/volume-1.zip)，解压后按包内《实验指南》运行。这个归档保留独立的中文目录及相对链接，更新线上内容时应单独核对离线版。
+使用 Typora 或 Obsidian 可下载[全书 ZIP](https://fracwtx.github.io/cs-notes/compiler/course.zip)，解压后打开 `00-阅读指南.md`。开发和发布构建都会运行 `scripts/export_course.py`，由当前正文生成带中文目录、相对链接和实验源码的离线包。另保留[第一卷初版归档](docs/public/compiler/volume-1.zip)。
 
 ## 3　发布
 
