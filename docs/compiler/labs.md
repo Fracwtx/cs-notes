@@ -85,3 +85,7 @@ python3 实验/check.py
 ## 15　第 16 章实验
 
 [查看实验、运行方法和源码](./labs/selection.md)　·　[返回第 16 章](./11-instruction-selection.md)
+
+## 16　第 17 章实验
+
+[查看实验、运行方法和源码](./labs/schedule.md)　·　[返回第 17 章](./12-instruction-scheduling.md)
